@@ -18,7 +18,7 @@ if __name__ == "__main__":
                 print("4. view all tasks")
                 print("5. exit app! (data will be lossed)!")
                 
-            print("-----------------------------------")
+            print("------------------------------------")
             while True:
                 try:
                     option = int(input("Enter the Option: "))
